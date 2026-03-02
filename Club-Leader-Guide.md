@@ -754,10 +754,3 @@ Everything else is optional but recommended.
 
 ---
 
-## Need Help?
-
-- 📧 Contact: pesuconnect@mail.com
-- 💬 Report issues in your club dashboard
-- 🐛 Found a bug? Let us know!
-
----
