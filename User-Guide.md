@@ -142,4 +142,4 @@ The Announcements section displays updates posted by the platform developers —
 
 > 📢 Keep an eye on this section to stay up to date with what's new!
 
-![Announcements Section](https://ibb.co/XxSYv0dx)
+![Announcements Section](https://ibb.co/DPMNFTcP)
