@@ -24,7 +24,7 @@ Want to start a club? You can submit a request and an admin will review it.
 3. Fill in the fields
 4. Click **Send Request** — your request is sent to an admin for review
 
-![Create Club Form](https://ibb.co/HpRxZ3b1)
+![Create Club Form](https://i.ibb.co/KzBLnSfR/Whats-App-Image-2026-03-02-at-12-27-27.jpg)
 
 > ⏳ **What happens next?** An admin will review your request. You'll be able to see whether it was **approved** or **rejected** from your [Dashboard](#checking-your-dashboard).
 
