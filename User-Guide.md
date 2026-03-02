@@ -37,13 +37,13 @@ Want to start a club? You can submit a request and an admin will review it.
 1. Click **Clubs** in the hero section to see all clubs on the platform
 2. Click any club card to open its full page
 
-![Clubs Page](https://ibb.co/VYJS3B8w)
+![Clubs Page](https://i.ibb.co/3m4NkhHR/Whats-App-Image-2026-03-02-at-12-31-15.jpg)
 
 ### Club Page
 
 Each club page shows the club's details, banner, description, and domain.
 
-![Club Detail Page](https://ibb.co/PzGvJ27q)
+![Club Detail Page](https://i.ibb.co/M5kxKzYF/Whats-App-Image-2026-03-02-at-12-34-28.jpg)
 
 ### Applying to a Club
 
@@ -64,7 +64,7 @@ If a club is currently **recruiting**, you'll see an **Apply** button on its pag
 1. Click **Events** in the hero section to see all upcoming events
 2. Each event card shows the event name, date, and a preview image
 
-![Events Page](https://ibb.co/5hgHX669)
+![Events Page](https://i.ibb.co/chSnK11v/Whats-App-Image-2026-03-02-at-12-37-47.jpg)
 
 ### Event Details
 
@@ -75,7 +75,7 @@ Click any event to open its full details page, which includes:
 - Organising club
 - Event banner image
 
-![Event Detail Page](https://ibb.co/jvVmDwX7)
+![Event Detail Page](https://i.ibb.co/ynhtqkjL/Whats-App-Image-2026-03-02-at-12-45-10.jpg)
 
 ### Registering for an Event
 
@@ -89,7 +89,7 @@ Click any event to open its full details page, which includes:
 
 Your Dashboard is your personal home base. Access it by clicking **Your Username** in the top right of the navigation bar.
 
-![Dashboard Overview](https://ibb.co/BHGTKJnr)
+![Dashboard Overview](https://i.ibb.co/cKw2X9YC/Whats-App-Image-2026-03-02-at-12-47-53.jpg)
 
 ---
 
@@ -132,7 +132,7 @@ The Requests section shows all the club and event requests you've submitted, alo
 | ❌ **Rejected** | Your request was not accepted |
 | 🔵 **Completed** | Your request has been fulfilled and the club or event is live |
 
-![Requests Section](https://ibb.co/tPxv5JZ1)
+![Requests Section](https://i.ibb.co/jZWQFrVj/Whats-App-Image-2026-03-02-at-12-48-04.jpg)
 
 ---
 
@@ -142,4 +142,4 @@ The Announcements section displays updates posted by the platform developers —
 
 > 📢 Keep an eye on this section to stay up to date with what's new!
 
-![Announcements Section](https://ibb.co/DPMNFTcP)
+![Announcements Section](https://i.ibb.co/qLgz8VqL/Whats-App-Image-2026-03-02-at-12-48-28.jpg)
