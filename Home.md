@@ -35,7 +35,7 @@ Campus Connect is a web-based platform built for university students, club leade
 
 - [User Guide](User-Guide) — for students using the platform
 - [Club Leader Guide](Club-Leader-Guide) — managing clubs and events
-- [Admin Guide](Admin-Guide) — approvals, event creation, and platform management
+- [Admin Guide](Admin-Guide) — club & event approvals, and platform management
 - [Contributing](Contributing) — how to contribute to the project
 
 ---
