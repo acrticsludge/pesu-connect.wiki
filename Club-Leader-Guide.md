@@ -14,9 +14,10 @@ Welcome to PESU Connect! This guide will help you create a new club and manage a
 6. [Staff Coordinator](#staff-coordinator)
 7. [Club Ranks & Leadership](#club-ranks--leadership)
 8. [Domains & Sub-Structure](#domains--sub-structure)
-9. [Viewing Your Club](#viewing-your-club)
-10. [Permissions & Access](#permissions--access)
-11. [Best Practices](#best-practices)
+9. [Creating & Managing Events](#creating--managing-events)
+10. [Viewing Your Club](#viewing-your-club)
+11. [Permissions & Access](#permissions--access)
+12. [Best Practices](#best-practices)
 
 ---
 
@@ -42,6 +43,13 @@ Welcome to PESU Connect! This guide will help you create a new club and manage a
 4. **Submit**
    - Click "Send Request" (Club creation requests require admin approval)
    - An admin will review and approve your club
+
+5. **Confirm in Dashboard**
+   - After submission, go to your **Dashboard**
+   - You'll see a "Pending Club Requests" section
+   - Your club request will appear there with approval status
+   - Once approved by an admin, you can proceed to edit the club
+   - You'll receive a notification when your club is approved
 
 ---
 
@@ -293,6 +301,172 @@ Each domain can have its own rank structure:
 
 ---
 
+## Creating & Managing Events
+
+### What Are Events?
+
+Events are activities, workshops, competitions, or meetings organized by your club. Examples:
+- Weekly coding workshops
+- Hackathons
+- Seminar sessions
+- Project showcases
+- Competition events
+- Club meetups
+
+### How to Create an Event
+
+1. **Go to Events Section**
+   - Navigate to the Events page
+   - Click **"Create New Event"** button
+
+2. **Fill in Required Information**
+   - **Event Name** _(Required)_ - Clear, descriptive title
+   - **Description** - Detailed explanation of the event
+   - **Start Date & Time** _(Required)_ - When the event begins
+   - **End Date & Time** _(Required)_ - When the event ends
+   - **Location** _(Required)_ - Where the event will be held (physical or virtual link)
+
+3. **Add Optional Details**
+   - **Event Banner Image** - Upload a promotional image
+   - **Categories** - Select relevant categories (Workshop, Hackathon, Seminar, etc.)
+   - **Tags** - Add descriptive tags for discoverability
+
+4. **Event Registration (Optional)**
+   - Toggle **"Enable Registration"** if you want to track attendees
+   - Set **Registration Deadline** - When people can no longer register
+   - Add **Max Capacity** - Maximum number of participants (leave blank for unlimited)
+   - Provide **Registration Link** - Google Form or registration platform link
+
+5. **Involved Clubs & Domains**
+   - Link other clubs or domains if this is a collaborative event
+   - Select which domains within your club are involved
+   - This helps with visibility and organization
+
+6. **Submit for Approval**
+   - Click **"Create Event"**
+   - Your event will be submitted for admin approval
+   - Status: **Pending** until approved
+
+### Event Approval Process
+
+**After Submission:**
+1. Your event appears in **Dashboard** with status **"Pending"**
+2. Admin reviews event details
+3. Event is either **Approved** or **Rejected**
+4. You'll receive notification of approval status
+5. Once approved, event appears on:
+   - Events homepage
+   - Your club's page
+   - Search results
+   - Calendar views
+
+❌ **Rejection Reasons:**
+- Inappropriate content
+- Missing required information
+- Conflicting with other events
+- Violating policies
+- Invalid dates or times
+
+### Editing an Event
+
+**After Approval:**
+- Click **"Edit Event"** on the event page
+- Make changes (most fields available)
+- Changes are applied immediately
+- No re-approval needed for minor edits
+
+### Event Details Guide
+
+#### Event Name
+- Clear and descriptive
+- Include event type if relevant
+- **Examples:**
+  - "Code Craft Weekly Workshop - Web Development"
+  - "Annual College Hackathon 2025"
+  - "Competitive Programming Contest #5"
+
+#### Description
+- **First paragraph:** Hook - Why should people attend?
+- **What will happen:** Agenda or flow of the event
+- **What to bring:** Materials, equipment needed
+- **Prerequisites:** Required knowledge or setup
+- **Contact info:** How to reach organizers if questions
+
+**Tips:**
+- Use clear formatting (paragraphs, bullets)
+- Keep readability in mind
+- Be specific about outcomes
+
+#### Date & Time
+- Use accurate date/time
+- Consider time zones if virtual
+- **Start Time:** When doors open / event begins
+- **End Time:** Expected finish time
+- Avoid overlapping with major campus events if possible
+
+#### Location
+- **Physical:** Building name, room number, campus
+  - **Example:** "Building A, Room 101, PESU Campus"
+- **Virtual:** Meeting link or platform
+  - **Example:** "Google Meet: meet.google.com/xyz"
+  - **Example:** "Zoom: zoom link in event details"
+- **Hybrid:** Specify both locations
+
+#### Event Banner Image
+- **Recommended Size:** 1200x600px
+- **Formats:** PNG, JPG, WebP
+- **Tips:**
+  - Make it visually appealing
+  - Include event title or key info
+  - Use club colors/branding
+  - Keep file under 2MB
+  - Ensure text is readable
+
+#### Categories
+Select primary category:
+- **WORKSHOP** - Training/learning session
+- **HACKATHON** - Hacking/coding marathon
+- **SEMINAR** - Expert talk/presentation
+- **COMPETITION** - Contest or challenge
+- **MEETUP** - Casual club gathering
+- **OTHER** - Miscellaneous events
+
+#### Tags
+Add 2-5 relevant tags for better discoverability:
+- Technology terms (Python, React, AI, etc.)
+- Skill levels (Beginner, Intermediate, Advanced)
+- Topics (Web Dev, Mobile, Data Science, etc.)
+- Interests (Competitive, Creative, Social, etc.)
+
+#### Registration Details
+- **Enable Registration:** Toggle if tracking attendees
+- **Deadline:** When registration closes (before event start)
+- **Max Capacity:** Limit participants (optional)
+- **Registration Link:** Google Form URL or platform
+  - **Format:** Full URL: `https://forms.google.com/your-form`
+
+### Viewing & Sharing Your Event
+
+**What Attendees See:**
+1. Event banner image
+2. Event name and description
+3. Date, time, location
+4. Number of interested people
+5. Involved clubs & domains
+6. Registration button (if enabled)
+
+### Event Visibility
+
+**Your event appears in:**
+- ✅ Home page - Events carousel
+- ✅ Events listing page
+- ✅ Search results
+- ✅ Calendar view
+- ✅ Club's event section
+- ✅ Category filtering
+
+---
+
 ## Viewing Your Club
 
 ### What Visitors See:
@@ -457,6 +631,31 @@ Each domain has its own dedicated page!
 - ❌ Don't create too many domains (limit to 5-6)
 - ❌ Don't leave domains empty (with no members)
 
+### 7. **Event Planning**
+
+- ✅ Plan events in advance and submit early for approval
+- ✅ Use clear, descriptive event names
+- ✅ Set realistic dates and times
+- ✅ Provide detailed descriptions with agenda
+- ✅ Use professional banner images
+- ✅ Collect RSVPs if expecting good attendance
+- ✅ Communicate registration deadlines clearly
+- ❌ Don't schedule conflicting events
+- ❌ Don't submit incomplete event details
+- ❌ Don't use misleading titles or descriptions
+- ❌ Don't forget to provide location details
+
+### 8. **Event Management**
+
+- ✅ Review registrations regularly
+- ✅ Send reminders to registered attendees
+- ✅ Update event details if changes occur
+- ✅ Provide virtual links for online events
+- ✅ Take event photos for club portfolio
+- ❌ Don't ignore low registration before event
+- ❌ Don't schedule last-minute changes
+- ❌ Don't make misleading event claims
+
 ---
 
 ## Frequently Asked Questions
@@ -505,6 +704,53 @@ Each domain has its own dedicated page!
 ### Q: Can I see who applied to my club?
 
 **A:** Check your recruitment form's responses directly. PESU Connect shows the "Apply Now" button, but the actual applications are in your form.
+
+### Q: How do I create an event?
+
+**A:** Go to the Events section, click "Create New Event", fill in required details (name, dates, location, description), and submit. Your event will be pending admin approval. Once approved, it appears on the platform.
+
+### Q: Do I need admin approval for events?
+
+**A:** Yes. All events require admin approval before appearing on the platform. You'll be notified when your event is approved or rejected. You can edit and resubmit if rejected.
+
+### Q: Can I edit my event after it's approved?
+
+**A:** Yes! You can edit approved events. Changes are applied immediately without needing re-approval (except for major changes that might require review).
+
+### Q: What information is required for an event?
+
+**A:** 
+- Event name
+- Event description
+- Start date and time
+- End date and time
+- Location (physical address or virtual link)
+
+Everything else is optional but recommended.
+
+### Q: How do I collect RSVPs/registrations for my event?
+
+**A:** 
+1. Enable registration on your event
+2. Set a registration deadline
+3. Provide a Google Form or registration link
+4. Check responses in your form to see who registered
+
+### Q: Can multiple clubs collaborate on an event?
+
+**A:** Yes! You can link other clubs and domains to your event in the "Involved Clubs & Domains" section. This helps share event visibility across clubs.
+
+### Q: What happens if I don't get approval for my event?
+
+**A:** 
+- You'll receive notification with rejection reason
+- Edit your event to address the issues
+- Resubmit for approval
+- Common issues: missing info, inappropriate content, policy violations
+
+### Q: Can I cancel an event after it's published?
+
+**A:** Yes. You can delete events from the event management page. Attendees won't be notified, so inform them separately.
 
 ---
 
