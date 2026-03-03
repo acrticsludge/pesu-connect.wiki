@@ -714,14 +714,6 @@ Everything else is optional but recommended.
 
 **A:** Yes! You can link other clubs and domains to your event in the "Involved Clubs & Domains" section. This helps share event visibility across clubs.
 
-### Q: What happens if I don't get approval for my event?
-
-**A:** 
-- You'll receive notification with rejection reason
-- Edit your event to address the issues
-- Resubmit for approval
-- Common issues: missing info, inappropriate content, policy violations
-
 ### Q: Can I cancel an event after it's published?
 
 **A:** Yes. You can delete events from the event management page. Attendees won't be notified, so inform them separately.
