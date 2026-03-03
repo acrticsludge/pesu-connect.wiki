@@ -743,14 +743,6 @@ Admins should monitor for:
 - Try different image file
 - Clear browser cache
 
-### Need Support?
-
-- 📧 Contact: pesuconnect@mail.com
-- 📝 Document the issue with screenshots
-- 🔍 Provide request/user IDs if applicable
-- 📅 Include timestamp of issue
-- 💬 Report bugs and feature requests
-
 ---
 
 ## Admin Permissions Summary
@@ -779,40 +771,6 @@ Admins should monitor for:
 | Moderate content         | ✅ Yes (if configured)         |
 | View admin logs          | ✅ Yes (if available)          |
 | Manage other admins      | ⚠️ Limited (can't demote self) |
-
----
-
-## Advanced Topics
-
-### Bulk Operations
-
-**Future Features** (if implemented):
-
-- Bulk user role changes
-- Batch club creation
-- Mass event scheduling
-- Automated reports
-- Scheduled tasks
-
-### Analytics & Reporting
-
-**What to Monitor:**
-
-- Total clubs on platform
-- Total events created/month
-- User growth metrics
-- Administrator activity
-- Content creation trends
-
-### API Access for Admins
-
-Admins have access to all APIs for:
-
-- User data retrieval
-- Club and event management
-- Request processing
-- Content administration
-- Analytics queries
 
 ---
 
@@ -869,11 +827,9 @@ Admins have access to all APIs for:
 ### If Account is Compromised
 
 1. **Change your password immediately**
-2. **Force logout from all devices** (if available)
-3. **Notify other admins**
-4. **Review recent actions** made under your account
-5. **Contact platform support**
-6. **Consider temporary admin suspension** if major changes detected
+2. **Notify other admins**
+3. **Review recent actions** made under your account
+4. **Contact platform support**
 
 ### If Spam/Abuse is Detected
 
