@@ -317,7 +317,7 @@ Events are activities, workshops, competitions, or meetings organized by your cl
 
 1. **Go to Events Section**
    - Navigate to the Events page
-   - Click **"Create New Event"** button
+   - Click **"New Event"** button
 
 2. **Fill in Required Information**
    - **Event Name** _(Required)_ - Clear, descriptive title
@@ -342,38 +342,16 @@ Events are activities, workshops, competitions, or meetings organized by your cl
    - Select which domains within your club are involved
    - This helps with visibility and organization
 
-6. **Submit for Approval**
+6. **Submit for Creation**
    - Click **"Create Event"**
-   - Your event will be submitted for admin approval
-   - Status: **Pending** until approved
-
-### Event Approval Process
-
-**After Submission:**
-1. Your event appears in **Dashboard** with status **"Pending"**
-2. Admin reviews event details
-3. Event is either **Approved** or **Rejected**
-4. You'll receive notification of approval status
-5. Once approved, event appears on:
-   - Events homepage
-   - Your club's page
-   - Search results
-   - Calendar views
-
-❌ **Rejection Reasons:**
-- Inappropriate content
-- Missing required information
-- Conflicting with other events
-- Violating policies
-- Invalid dates or times
+   - Your event will be created
 
 ### Editing an Event
 
-**After Approval:**
+**After Creation:**
 - Click **"Edit Event"** on the event page
 - Make changes (most fields available)
 - Changes are applied immediately
-- No re-approval needed for minor edits
 
 ### Event Details Guide
 
