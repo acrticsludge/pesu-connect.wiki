@@ -707,15 +707,11 @@ Each domain has its own dedicated page!
 
 ### Q: How do I create an event?
 
-**A:** Go to the Events section, click "Create New Event", fill in required details (name, dates, location, description), and submit. Your event will be pending admin approval. Once approved, it appears on the platform.
+**A:** Go to the Events section, click "New Event", fill in required details (name, dates, location, description), and submit. It will appear on the platform.
 
-### Q: Do I need admin approval for events?
+### Q: Can I edit my even?
 
-**A:** Yes. All events require admin approval before appearing on the platform. You'll be notified when your event is approved or rejected. You can edit and resubmit if rejected.
-
-### Q: Can I edit my event after it's approved?
-
-**A:** Yes! You can edit approved events. Changes are applied immediately without needing re-approval (except for major changes that might require review).
+**A:** Yes! Club leads of the involved clubs can edit the event. Changes are applied immediately.
 
 ### Q: What information is required for an event?
 
@@ -753,4 +749,3 @@ Everything else is optional but recommended.
 **A:** Yes. You can delete events from the event management page. Attendees won't be notified, so inform them separately.
 
 ---
-
